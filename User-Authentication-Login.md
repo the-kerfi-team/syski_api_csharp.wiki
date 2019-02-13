@@ -8,6 +8,10 @@
 
 **URL Parameter:** None
 
+**Notes:**
+
+The only error responses are to do with a malformed data parameter the API will not leak any information about if it was the username or password that was incorrect
+
 **Data Parameter:**
 
 ```json
@@ -59,8 +63,3 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Code** : `400 BAD REQUEST`
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Content:** `{{"Email":["The Email field is required."], "Password":["The Password field is required."]}}`
-
-
-**Notes:**
-
-The only error responses are to do with a malformed data parameter the API will not leak any information about if it was the username or password that was incorrect
