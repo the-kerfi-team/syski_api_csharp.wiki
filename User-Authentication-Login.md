@@ -40,7 +40,7 @@
 }
 ```
 
-**Error Response(s):**
+## Error Response(s):
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Condition** : If 'username' and 'password' combination is wrong.
 
