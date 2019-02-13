@@ -4,7 +4,7 @@
 
 **Method:** `POST`
   
-**Auth Required:** NO
+**Auth Required:** No
 
 **URL Parameter:** None
 
